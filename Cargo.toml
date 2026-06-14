@@ -1,7 +1,8 @@
 [package]
 name = "silence-interrupter"
 description = "Play brainrot sounds at random time intervals, keeping you on edge."
-categories = ["command-line-utilities", "multimedia::audio"]
+categories = ["command-line-utilities", "multimedia::audio", "games"]
+keywords = ["audio", "brainrot", "background", "cli", "fun"]
 repository = "https://github.com/sermuns/silence-interrupter"
 version = "0.1.2"
 edition = "2024"
